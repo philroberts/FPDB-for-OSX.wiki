@@ -3,7 +3,7 @@
 1. Run FPDB.
 1. You should see this:
 
-![FPDB startup](https://raw.githubusercontent.com/wiki/philroberts/FPDB-for-OSX/images/firstrun1.png)
+![FPDB startup](images/firstrun1.png)
 
 Followed by this:
 
