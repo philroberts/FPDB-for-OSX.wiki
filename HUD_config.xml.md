@@ -1,5 +1,3 @@
-# HUD_config.xml
-
 This file contains all of FPDB's configuration information.  Reminder - you can always edit it thusly:
 
 ```open -e ~/.fpdb/HUD_config.xml```.
