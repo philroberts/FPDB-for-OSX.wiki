@@ -1,4 +1,4 @@
-1. Download the latest release.
+1. Download the latest release [here](https://github.com/philroberts/FPDB-for-OSX/releases/download/0.41.0-rc1/fpdb-0.41.0-rc1.zip).
 1. Extract the zip file wherever you like.
 1. Run FPDB.
 1. You should see this:
