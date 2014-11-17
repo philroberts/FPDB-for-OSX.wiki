@@ -1,6 +1,8 @@
-This file contains all of FPDB's configuration information.  Reminder - you can always edit it thusly:
+This file contains all of FPDB's configuration information.  You can always edit it thusly:
 
 ```open -e ~/.fpdb/HUD_config.xml```.
+
+This will open Apple's TextEdit application.  Unfortunately TextEdit is too clever for its own good and must be beaten into submission.  Hit the Edit menu => Substitutions, and turn off Smart Quotes before editing anything.
 
 If you make a mess of the config file, you can always delete or move it and FPDB will create a new one for you.
 
