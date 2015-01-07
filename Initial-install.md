@@ -1,3 +1,5 @@
+**Before you start:** there is a known bug with PyInstaller, the software I use to package FPDB.  As a result, the FPDB mac app will only work on OSX 10.9 or later.
+
 1. Download the latest release [here](https://github.com/philroberts/FPDB-for-OSX/releases/).
 1. Extract the zip file wherever you like.
 1. Run FPDB.
