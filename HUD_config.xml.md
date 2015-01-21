@@ -1,8 +1,18 @@
-This file contains all of FPDB's configuration information.  You can always edit it thusly:
+This file contains all of FPDB's configuration information.
+
+# On Mac
+
+You can always edit it thusly:
 
 ```open -e ~/.fpdb/HUD_config.xml```.
 
 This will open Apple's TextEdit application.  Unfortunately TextEdit is too clever for its own good and must be beaten into submission.  Hit the Edit menu => Substitutions, and turn off Smart Quotes before editing anything.
+
+# On Windows
+
+The config file should be ```%appdata%\fpdb\HUD_config.xml```.  You can edit it with notepad.
+
+# General notes
 
 If you make a mess of the config file, you can always delete or move it and FPDB will create a new one for you.
 
@@ -159,4 +169,4 @@ Define which hand history converter to use for which site.  This should all be s
 
 If you want to use a MySQL or Postgres database, you would uncomment the corresponding line and fill in the details appropriately, then comment out the sqlite line.  (`<!-- this is an xml comment -->`)
 
-**NB the binary app distribution does not support MySQL or Postgres yet**.
+**NB the windows binary app distribution does not support Postgres yet.  The mac app does not support MySQL yet**.
