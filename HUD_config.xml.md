@@ -122,7 +122,7 @@ The number of rows and columns to display in the stat blocks.
 The row and column to display this stat in.
 
 ### _stat_name
-The name of the stat.  This references internal python functions for stat generation.  Unfortunately we do not have a comprehensive list of available stats.  _Most_ of them should be referenced somewhere in the default config file though.
+The name of the stat.  This references internal python functions for stat generation.  [[Here|HUD-stats]] is a comprehensive list of available stats.
 
 ### popup
 This is an extra HUD window that will pop up when you right-click this stat.  Popups are defined later in the config file.
