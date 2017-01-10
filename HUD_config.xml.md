@@ -168,5 +168,3 @@ Define which hand history converter to use for which site.  This should all be s
     </supported_databases>
 
 If you want to use a MySQL or Postgres database, you would uncomment the corresponding line and fill in the details appropriately, then comment out the sqlite line.  (`<!-- this is an xml comment -->`)
-
-**NB the windows binary app distribution does not support Postgres yet.  The mac app does not support MySQL yet**.
